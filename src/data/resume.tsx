@@ -154,6 +154,18 @@ export const DATA = {
 
   work: [
     {
+      company: "Microace Software",
+      href: "",
+      badges: [],
+      location: "",
+      title: "Full Stack Developer",
+      logoUrl: "",
+      start: "July 2026",
+      end: "Present",
+      description:
+        "Worked on Hotel ERP and POS systems with multi-currency, multi-region, and currency conversion support.",
+    },
+    {
       company: "Brihat Infotech",
       href: "",
       badges: [],
@@ -201,11 +213,11 @@ export const DATA = {
   projects: [
     {
       title: "NewsGlance - AI news Platform",
-      href: "https://newsglance.vercel.app",
+      href: "https://www.loom.com/share/2e0b390aaa1349018f3175eca94f9450",
       dates: "2026",
-      active: true,
+      active: false,
       description:
-        "A live AI-powered news platform built alone, end to end. Redis-first caching cuts API calls by 80%+. AWS Bedrock for AI summarisation, Polly for TTS audio, Cashfree payments, JWT auth with token blacklisting — deployed via Docker on AWS EC2 behind CloudFront.",
+        "An AI-powered news platform built alone, end to end. Redis-first caching cuts API calls by 80%+. AWS Bedrock for AI summarisation, Polly for TTS audio, Cashfree payments, JWT auth with token blacklisting — deployed via Docker on AWS EC2 behind CloudFront. Currently not live because my AWS $100 credit expired — please see the Video Demo.",
       technologies: [
         "Node.js",
         "TypeScript",
@@ -221,11 +233,6 @@ export const DATA = {
         "Tailwind CSS"
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://newsglance.vercel.app",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Video Demo",
           href: "https://www.loom.com/share/2e0b390aaa1349018f3175eca94f9450",

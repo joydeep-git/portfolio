@@ -74,7 +74,7 @@ export const ResumeCard = ({
                   </span>
                 )}
                 {
-                  href && <ChevronRightIcon
+                  (href || description) && <ChevronRightIcon
                     className={cn(
                       "size-4 translate-x-0 transform opacity-0 transition-all duration-300 ease-out group-hover:translate-x-1 group-hover:opacity-100",
                       isExpanded ? "rotate-90" : "rotate-0"
@@ -125,13 +125,15 @@ export const ResumeCard = ({
   } else {
     return (
       <div
-        className="block"
+        className={cn("block", description && "cursor-pointer")}
         role={description ? "button" : undefined}
         tabIndex={description ? 0 : undefined}
+        onClick={description ? () => setIsExpanded(!isExpanded) : undefined}
         onKeyDown={
           description
             ? (e: React.KeyboardEvent<HTMLDivElement>) => {
               if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
                 setIsExpanded(!isExpanded);
               }
             }
